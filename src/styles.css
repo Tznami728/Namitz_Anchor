@@ -32,7 +32,7 @@ body[data-theme="dark"] {
   local("Noto Sans JP"),
   local("Noto Sans SC"),
   local("PingFang"),
-  url(\utils\NotoSansTC-VariableFont_wght.ttf);
+  url(https://namitz.com/utils/NotoSansTC-VariableFont_wght.ttf) format("truetype");
 }
 
 @font-face {
@@ -42,7 +42,7 @@ body[data-theme="dark"] {
   local("Noto Serif SC"),
   local("LiSong"),
   local("Songti TC"),
-  url(\utils\NotoSerifTC-VariableFont_wght.ttf);
+  url(https://namitz.com/utils/NotoSerifTC-VariableFont_wght.ttf) format("truetype");
 }
 
 /*Global styles*/
@@ -56,9 +56,9 @@ body {
   background: var(--bg-color);
   color: var(--text-color);
   transition: background-color 1000ms ease, color 5000ms ease;
-  background-image: radial-gradient(var(--bg-dot-color) 10%, transparent 0);
+  /*background-image: radial-gradient(var(--bg-dot-color) 10%, transparent 0);
   background-size: 18px 18px;
-  background-attachment: fixed;
+  background-attachment: fixed;*/
 }
 
 main {
