@@ -102,6 +102,16 @@ eleventyConfig.addFilter("charCount", (content) => {
   return text.length;
 });
 
+// 擷取文章第一個段落
+eleventyConfig.addFilter("firstParagraph", (content) => {
+  if (!content) {
+    return "";
+  }
+
+  const match = String(content).match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
+  return match ? match[1].replace(/\s+/g, " ").trim() : "";
+});
+
 // 自訂 strftime filter，支援 %Y, %m, %d, %m-%d 格式
 eleventyConfig.addFilter("strftime", (date, format) => {
   if (!(date instanceof Date)) {
