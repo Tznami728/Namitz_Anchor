@@ -109,7 +109,9 @@ eleventyConfig.addFilter("firstParagraph", (content) => {
   }
 
   const match = String(content).match(/<p\b[^>]*>([\s\S]*?)<\/p>/i);
-  return match ? match[1].replace(/\s+/g, " ").trim() : "";
+  return match
+    ? match[1].split(/(?: {2,}|<br\s*\/?>)/i, 1)[0].replace(/\s+/g, " ").trim()
+    : "";
 });
 
 // 自訂 strftime filter，支援 %Y, %m, %d, %m-%d 格式

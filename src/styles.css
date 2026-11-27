@@ -90,23 +90,23 @@ ol {
 }
 
 li {
-  margin-top: 0.1rem;
-  margin-bottom: 0.3rem;
+  /*margin-top: 5rem;*/
+  margin-bottom: 0.2rem;
 }
 
 h1 {
   font-size: 2rem;
   font-weight: 800;
   margin-top: 2rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
 }
 
 h2 {
   font-size: 2rem;
   font-family: Sans-font, sans-serif;
   font-weight: 100;
-  margin-top: 1rem;
-  margin-bottom: 2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
 }
 
 h3 {
@@ -117,6 +117,12 @@ h3 {
 strong {
   font-weight: 500;
   font-family: Sans-font, sans-serif;
+}
+
+.liltext {
+  font-size: 0.6rem;
+  font-family: Sans-font, sans-serif;
+  color: var(--border-color);
 }
 
 
