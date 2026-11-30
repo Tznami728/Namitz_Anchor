@@ -5,7 +5,7 @@ layout: post.njk
 hashtags: 
  - Blogblog同樂會
 ---
-剛好趁這個機會，來回顧我今年初開啟這個部落格，至今的心得與收穫。  
+趁此回顧我今年初開啟這個部落格，至今的心得與收穫。
 
 > 這是我在「[BlogBlog 同樂會 - 2026 年 11 月](https://blogblog.club/party/)」的投稿文章。本月主題是「[部落格文章（與他們的產地）](https://blog.giveanornot.com/blogblogparty-blog-posts)」，由 [資工小廢物 - JN](https://blog.giveanornot.com/) 主持。如果你有自己的部落格，歡迎一起來參加！  
 
