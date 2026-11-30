@@ -26,8 +26,9 @@ title: 部落格
         <h2>最新 &nbsp;</h2>
         <h3><a href="{{ latestPost.url }}">{{ latestPost.data.title }}</a></h3>
         <p>{{ latestPost.templateContent | firstParagraph | striptags }}</p>
-        <p class="meta">{{ latestPost.data.date | strftime("%Y-%m-%d") }}
-        <a href="{{ latestPost.url }}">→查看更多</a>
+        <p class="meta">
+          {{ latestPost.data.date | strftime("%Y-%m-%d") }}
+          <a href="{{ latestPost.url }}">→查看更多</a>
         </p>
       </article>
     </section>
@@ -67,9 +68,11 @@ title: 部落格
       
       {% set isCurrent = post.url == page.url %}
       <li class="{% if isCurrent %}active{% endif %}">
-        <span class="meta">{{ post.data.date | strftime("%m-%d") }}</span>
-        <a href="{{ post.url }}">{{ post.data.title }}</a>
-        <span class="liltext">{{ post.templateContent | firstParagraph | striptags }}</span>
+        <a href="{{ post.url }}">{{ post.data.title }}</a><br>
+        <span class="meta">
+          {{ post.data.date | strftime("%m-%d") }}
+          {{ post.templateContent | firstParagraph | striptags }}
+        </span>
       </li>
       <br>
     {% endif %}

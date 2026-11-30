@@ -76,7 +76,7 @@ eleventyConfig.addFilter("readableDate", (dateObj, inputPath) => {
   const year = d.getFullYear();
   const month = String(d.getMonth() + 1).padStart(2, "0");
   const day = String(d.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
+  return `${year}-${month}/${day}`;
 });
 
 // 計算閱讀時間的 filter
@@ -128,10 +128,10 @@ eleventyConfig.addFilter("strftime", (date, format) => {
   if (format === "%Y") return year.toString();
   if (format === "%m") return month;
   if (format === "%d") return day;
-  if (format === "%m-%d") return `${month}-${day}`;
+  if (format === "%m-%d") return `${month}/${day}`;
   
   // 默認返回 YYYY-MM-DD
-  return `${year}-${month}-${day}`;
+  return `${year}-${month}/${day}`;
 });
 
 // 自訂 filter：將 hashtag 內容轉成可點擊連結
