@@ -3,6 +3,7 @@ title: 錨點啟航
 date: 2026-11-12
 layout: post.njk
 hashtags: 
+ - 部落格
  - Blogblog同樂會
 ---
 趁此回顧我今年初開啟這個部落格，至今的心得與收穫。
