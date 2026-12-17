@@ -252,7 +252,7 @@ aside li.active a {
   border-collapse: collapse;
   border: 1px solid var(--border-color);
   padding: 5px;
-  /*font-size: 0.9rem;*/
+  font-size: 0.9rem;
   font-family: Sans-font, sans-serif;
 }
 
